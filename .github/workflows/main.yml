@@ -10,6 +10,8 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: 'temurin', java-version: '17' }
       - uses: gradle/gradle-build-action@v2
+  with:
+    gradle-version: 8.7
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with: { name: Marpol-Majid-2027-APK, path: app/build/outputs/apk/debug/*.apk }
